@@ -38,7 +38,7 @@ AWC 2027 Registration & Record Submission
 
 ## **Information to be Collected**
 
-Alias, email address, alias pronunciation, region/nationality, rules agreement record, Discord handle/display name/avatar, Discord server join status, submitted play records, replays (key inputs, tile judgements, gameplay settings, gameplay environment information (info/version/settings of other mods installed, integrity hashes of game and mod files)), IP address, connection information such as User-Agent, server communication log, server communication token
+Alias, email address, alias pronunciation, region/nationality, rules agreement record, Discord handle/display name/avatar, Discord server join status, submitted play records, replays (key inputs, tile judgment, gameplay settings, gameplay environment information (info/version/settings of other mods installed, integrity hashes of game and mod files)), IP address, connection information such as User-Agent, server communication log, server communication token
 
 ## **Processing and Retention Period**
 (Alias, rules agreement record, submitted play records, replays) **Eternal**
