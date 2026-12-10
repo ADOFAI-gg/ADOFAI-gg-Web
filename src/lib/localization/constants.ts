@@ -7,8 +7,6 @@ export const extraSections = [
 	'level-create',
 	'form',
 	'errors',
-	'manage',
-	'profile',
-	'comment',
-	'mod'
+	'my-levels',
+	'manage'
 ] as const
