@@ -16,7 +16,7 @@ AWC 2027 참가 신청 및 기록 제출
 
 ## 처리·보유 기간
 
-(명의, 규정 동의 기록, 제출한 플레이 기록, 리플레이) **영구적**
+(명의, 규정 동의 기록, 제출한 플레이 기록, 리플레이) **영구적** (부정행위 여부 확인을 위함)
 
 (서버 통신 기록) 7일
 
@@ -41,7 +41,7 @@ AWC 2027 Registration & Record Submission
 Alias, email address, alias pronunciation, region/nationality, rules agreement record, Discord handle/display name/avatar, Discord server join status, submitted play records, replays (key inputs, tile judgment, gameplay settings, gameplay environment information (info/version/settings of other mods installed, integrity hashes of game and mod files)), IP address, connection information such as User-Agent, server communication log, server communication token
 
 ## **Processing and Retention Period**
-(Alias, rules agreement record, submitted play records, replays) **Eternal**
+(Alias, rules agreement record, submitted play records, replays) **Eternal** (to check for cheating)
 
 (Server communication log) 7 days
 
